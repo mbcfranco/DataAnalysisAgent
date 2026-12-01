@@ -1,0 +1,33 @@
+# Secrets / local config
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Recorded / generated audio (keep folder via .gitkeep)
+audios/*
+!audios/.gitkeep
+
+# OS / editor
+.DS_Store
+.cursor/
+.nicegui/
+*.swp
+.idea/
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
